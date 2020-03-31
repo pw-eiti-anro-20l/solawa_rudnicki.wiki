@@ -36,3 +36,5 @@ LUB
    roslaunch anro2 moving.launch
 
 ## Mechanizmy komunikacji
+
+Grafy przedstawiajace komunikacje miedzy robot_state_publisher->rviz  oraz miedzy joint_state_publisher->robot_state_publisher->rviz mozemy obejrzec w katalogu graph
