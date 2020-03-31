@@ -1,19 +1,19 @@
 # LABORATORIUM NR 2
 ## Pliki źródłowe
-###1)Folder scripts
+### 1)Folder scripts
 dhconverter.py - program przeliczający zadane wartości z tabeli DH na reprezentację rotacji adekwatną dla URDF(rpy,xyz); korzystający z biblioteki json, która umożliwia nam czytanie z pliku dh.json, w którym zamieszcamy paramtery naszego robota w notacji DH; program rezultat końcowy zapisuje do pliku urdf.yaml
 
-###2)Folder yaml
+### 2)Folder yaml
 dh.json - wpisujemy w tym pliku pozadane wartosci w notacji DH, format json umozliwia nam ich latwy odczyt ze wzgledu na swoja postac nazwa->wartosc
 
 urdf.yaml - plik o rozszerzeniu yaml, do ktorego zapisalismy paramtery poszczegolnych czlonow i stawow w formacie dogodnym dla urdf; ten wplik wczytujemy w naszych plikach urdf jako xacro i korzystamy z jego wartosci tak jak przy innych makrach
 
-###3)Folder urdf
+### 3)Folder urdf
 static.urdf- utworzony przez nas plik urdf,zawierajacy model nieruchomego manipulatora; korzysta ze zdefiniowanych przez nas makr
 
 moving.urdf- utworzony przez nas plik urdf,zawierajacy model manipulatora ruchomego z mozliwoscia manewrowania stawami. Pierwsze dwa stawy sa typu relovute, obracające się w pewnym zakresie, a trzecie prismatic: poruszające się wzdłuż jednej osi.
 
-###4)Folder launch
+### 4)Folder launch
 static.launch- uruchamia robotic_state_publisher, pobierając parametry z pliku static.urdf i pokazuje model tego manipulatora w rviz.
 
 moving.launch- uruchamia robotic_state_publisher oraz joint_state_publisher, biorąc parametry z pliku moving.urdf. Uruchamia rviz, przedstawiając model robota, a także okno gui służące do zmiany położeń złącz.
