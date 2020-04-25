@@ -35,15 +35,30 @@ kdl.rviz- plik konfiguracyjny rviz dla kdl.launch
 nonkdl.rviz- plik konfiguracyjny rviz dla nonkdl.launch 
 
 ## Jak wpisać zadane wartości i przeliczyć je za pomocą dhconverter.py
-1) cd catkin_ws
-2) source /opt/ros/melodic/setup.bash 
+1) source /opt/ros/melodic/setup.bash 
    source devel/setup.bash
-3) cd src/solawa_rudnicki/anro2/yaml 
-4) Wpisujemy odpowiednie wartosci DH do pliku dh.json
-5) rosrun anro2 dhconverter.py
+2) cd src/solawa_rudnicki/anro3/yaml 
+3) Wpisujemy odpowiednie wartosci DH do pliku dh.json
+4) rosrun anro2 dhconverter.py
 
 
-## Jak uruchomic 
+## Jak uruchomic ( tylko NONKDL )
+1) source /opt/ros/melodic/setup.bash 
+   source devel/setup.bash
+2) cs src/solawa_rudnicki/anro3/launch
+3)roslaunch nonkdl.launch
+
+## Jak uruchomic ( tylko KDL )
+1) source /opt/ros/melodic/setup.bash 
+   source devel/setup.bash
+2) cs src/solawa_rudnicki/anro3/launch
+3)roslaunch kdl.launch
+
+## Jak uruchomic ( KDL i NONKDL )
+1) source /opt/ros/melodic/setup.bash 
+   source devel/setup.bash
+2) cs src/solawa_rudnicki/anro3/launch
+3)roslaunch comparision.launch
 
 
 ## Mechanizmy komunikacji
