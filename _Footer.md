@@ -37,7 +37,7 @@ LUB
 
 ## Mechanizmy komunikacji
 
-Grafy przedstawiajace komunikacje miedzy poszczegolnymi wezlami znajdziemy w katalogu graphs:
+###Grafy przedstawiajace komunikacje miedzy poszczegolnymi wezlami znajdziemy w katalogu graphs:
 1)komunikacja z wykorzystaniem węzla NONKDL ->NONKDLgraph.png
 1)komunikacja z wykorzystaniem węzla KDL -> KDLgraph.png
 1)komunikacja z wykorzystaniem obu węzłów -> COMPARISIONgraph.png
