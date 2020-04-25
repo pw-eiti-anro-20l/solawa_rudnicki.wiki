@@ -18,6 +18,11 @@ static.launch- uruchamia robotic_state_publisher, pobierając parametry z pliku 
 
 moving.launch- uruchamia robotic_state_publisher oraz joint_state_publisher, biorąc parametry z pliku moving.urdf. Uruchamia rviz, przedstawiając model robota, a także okno gui służące do zmiany położeń złącz.
 
+kdl.launch -  uruchamia robotic_state_publisher,joint_state_publisher oraz węzeł KDL(obliczający kinematykę prostą końcówki z wykorzystaniem biblioteki KDL, publikujący wynik w postaci obiektu PostStamped oraz obiektu Marker)
+
+nonkdl.launch -  uruchamia robotic_state_publisher,joint_state_publisher oraz węzeł NONKDL(obliczający kinematykę prostą końcówki bez wykorzystania biblioteki KDL, publikujący wynik w postaci obiektu PostStamped oraz obiektu Marker)
+
+comparision.launch -  uruchamia robotic_state_publisher,joint_state_publisher,węzeł NONKDL oraz węzeł KDL (umożliwiając porównanie działania obliczania prostej kinematyki z użyciem biblioteki KDL oraz bez jej użycia)
 ## Jak wpisać zadane wartości i przeliczyć je za pomocą dhconverter.py
 1) cd catkin_ws
 2) source /opt/ros/melodic/setup.bash 
@@ -27,16 +32,10 @@ moving.launch- uruchamia robotic_state_publisher oraz joint_state_publisher, bio
 5) rosrun anro2 dhconverter.py
 
 ## Jak uruchomic 
-### static/moving
-1) cd catkin_ws
-2) source /opt/ros/melodic/setup.bash 
-   source devel/setup.bash
-3) roslaunch anro2 static.launch 
-LUB
-   roslaunch anro2 moving.launch
+
 
 ## Mechanizmy komunikacji
 ### Grafy przedstawiajace komunikacje miedzy poszczegolnymi wezlami znajdziemy w katalogu graphs:
 1)komunikacja z wykorzystaniem węzla NONKDL ->NONKDLgraph.png
-1)komunikacja z wykorzystaniem węzla KDL -> KDLgraph.png
-1)komunikacja z wykorzystaniem obu węzłów -> COMPARISIONgraph.png
+2)komunikacja z wykorzystaniem węzla KDL -> KDLgraph.png
+3)komunikacja z wykorzystaniem obu węzłów -> COMPARISIONgraph.png
