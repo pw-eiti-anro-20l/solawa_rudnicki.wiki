@@ -3,6 +3,10 @@
 ### 1)Folder scripts
 dhconverter.py - program przeliczający zadane wartości z tabeli DH na reprezentację rotacji adekwatną dla URDF(rpy,xyz); korzystający z biblioteki json, która umożliwia nam czytanie z pliku dh.json, w którym zamieszcamy paramtery naszego robota w notacji DH; program rezultat końcowy zapisuje do pliku urdf.yaml
 
+NONKDL_DKIN.py - program wczytujący parametry z pliku dh.json ; odczytujący z joint_state_publisher kąty złącz; obliczający kinematykę prostą bez użycia biblioteki KDL; po kolei tworzy poszczególne macierze jednorodne, a na koniec wymnaża je otrzymując wynikową macierz będącą rozwiązaniem kinematyki prostej; publikuje wynik w postaci obiektu PoseStamped na temacie nkdl_pose oraz w postaci Marker na temacie nkdl_visual
+
+KDL_DKIN.py- .....
+
 ### 2)Folder yaml
 dh.json - wpisujemy w tym pliku pozadane wartosci w notacji DH, format json umozliwia nam ich latwy odczyt ze wzgledu na swoja postac nazwa->wartosc
 
