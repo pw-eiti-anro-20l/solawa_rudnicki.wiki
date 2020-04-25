@@ -45,24 +45,24 @@ nonkdl.rviz- plik konfiguracyjny rviz dla nonkdl.launch
 ## Jak uruchomic ( tylko NONKDL )
 1) source /opt/ros/melodic/setup.bash 
    source devel/setup.bash
-2) cs src/solawa_rudnicki/anro3/launch
+2) cd src/solawa_rudnicki/anro3/launch
 3) roslaunch nonkdl.launch
 
 ## Jak uruchomic ( tylko KDL )
 1) source /opt/ros/melodic/setup.bash 
    source devel/setup.bash
-2) cs src/solawa_rudnicki/anro3/launch
+2) cd src/solawa_rudnicki/anro3/launch
 3) roslaunch kdl.launch
 
 ## Jak uruchomic ( KDL i NONKDL )
 1) source /opt/ros/melodic/setup.bash 
    source devel/setup.bash
-2) cs src/solawa_rudnicki/anro3/launch
+2) cd src/solawa_rudnicki/anro3/launch
 3) roslaunch comparision.launch
 
 
 ## Mechanizmy komunikacji
 ### Grafy przedstawiajace komunikacje miedzy poszczegolnymi wezlami znajdziemy w katalogu graphs:
-1)komunikacja z wykorzystaniem węzla NONKDL ->NONKDLgraph.png
-2)komunikacja z wykorzystaniem węzla KDL -> KDLgraph.png
-3)komunikacja z wykorzystaniem obu węzłów -> COMPARISIONgraph.png
+1) komunikacja z wykorzystaniem węzla NONKDL ->NONKDLgraph.png
+2) komunikacja z wykorzystaniem węzla KDL -> KDLgraph.png
+3) komunikacja z wykorzystaniem obu węzłów -> COMPARISIONgraph.png
