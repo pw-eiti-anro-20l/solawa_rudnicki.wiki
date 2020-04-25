@@ -1,4 +1,4 @@
-# LABORATORIUM NR 2
+# LABORATORIUM NR 3
 ## Pliki źródłowe
 ### 1)Folder scripts
 dhconverter.py - program przeliczający zadane wartości z tabeli DH na reprezentację rotacji adekwatną dla URDF(rpy,xyz); korzystający z biblioteki json, która umożliwia nam czytanie z pliku dh.json, w którym zamieszcamy paramtery naszego robota w notacji DH; program rezultat końcowy zapisuje do pliku urdf.yaml
@@ -37,4 +37,7 @@ LUB
 
 ## Mechanizmy komunikacji
 
-Grafy przedstawiajace komunikacje miedzy robot_state_publisher->rviz  oraz miedzy joint_state_publisher->robot_state_publisher->rviz mozemy obejrzec w katalogu graph
+Grafy przedstawiajace komunikacje miedzy poszczegolnymi wezlami znajdziemy w katalogu graphs:
+1)komunikacja z wykorzystaniem węzla NONKDL ->NONKDLgraph.png
+1)komunikacja z wykorzystaniem węzla KDL -> KDLgraph.png
+1)komunikacja z wykorzystaniem obu węzłów -> COMPARISIONgraph.png
