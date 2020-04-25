@@ -31,6 +31,12 @@ comparision.launch -  uruchamia robotic_state_publisher,joint_state_publisher,wÄ
 4) Wpisujemy odpowiednie wartosci DH do pliku dh.json
 5) rosrun anro2 dhconverter.py
 
+### 5)Folder rviz
+comparision.rviz- plik konfiguracyjny rviz dla comparsion.launch
+
+kdl.rviz- plik konfiguracyjny rviz dla kdl.launch 
+
+nonkdl.rviz- plik konfiguracyjny rviz dla nonkdl.launch 
 ## Jak uruchomic 
 
 
