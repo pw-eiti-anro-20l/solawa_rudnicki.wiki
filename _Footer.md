@@ -23,6 +23,13 @@ kdl.launch -  uruchamia robotic_state_publisher,joint_state_publisher oraz węze
 nonkdl.launch -  uruchamia robotic_state_publisher,joint_state_publisher oraz węzeł NONKDL(obliczający kinematykę prostą końcówki bez wykorzystania biblioteki KDL, publikujący wynik w postaci obiektu PostStamped oraz obiektu Marker)
 
 comparision.launch -  uruchamia robotic_state_publisher,joint_state_publisher,węzeł NONKDL oraz węzeł KDL (umożliwiając porównanie działania obliczania prostej kinematyki z użyciem biblioteki KDL oraz bez jej użycia)
+### 5)Folder rviz
+comparision.rviz- plik konfiguracyjny rviz dla comparsion.launch
+
+kdl.rviz- plik konfiguracyjny rviz dla kdl.launch 
+
+nonkdl.rviz- plik konfiguracyjny rviz dla nonkdl.launch 
+
 ## Jak wpisać zadane wartości i przeliczyć je za pomocą dhconverter.py
 1) cd catkin_ws
 2) source /opt/ros/melodic/setup.bash 
@@ -31,12 +38,7 @@ comparision.launch -  uruchamia robotic_state_publisher,joint_state_publisher,w�
 4) Wpisujemy odpowiednie wartosci DH do pliku dh.json
 5) rosrun anro2 dhconverter.py
 
-### 5)Folder rviz
-comparision.rviz- plik konfiguracyjny rviz dla comparsion.launch
 
-kdl.rviz- plik konfiguracyjny rviz dla kdl.launch 
-
-nonkdl.rviz- plik konfiguracyjny rviz dla nonkdl.launch 
 ## Jak uruchomic 
 
 
