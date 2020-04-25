@@ -46,19 +46,19 @@ nonkdl.rviz- plik konfiguracyjny rviz dla nonkdl.launch
 1) source /opt/ros/melodic/setup.bash 
    source devel/setup.bash
 2) cs src/solawa_rudnicki/anro3/launch
-3)roslaunch nonkdl.launch
+3) roslaunch nonkdl.launch
 
 ## Jak uruchomic ( tylko KDL )
 1) source /opt/ros/melodic/setup.bash 
    source devel/setup.bash
 2) cs src/solawa_rudnicki/anro3/launch
-3)roslaunch kdl.launch
+3) roslaunch kdl.launch
 
 ## Jak uruchomic ( KDL i NONKDL )
 1) source /opt/ros/melodic/setup.bash 
    source devel/setup.bash
 2) cs src/solawa_rudnicki/anro3/launch
-3)roslaunch comparision.launch
+3) roslaunch comparision.launch
 
 
 ## Mechanizmy komunikacji
