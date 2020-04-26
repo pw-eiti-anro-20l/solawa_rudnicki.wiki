@@ -67,5 +67,14 @@ nonkdl.rviz- plik konfiguracyjny rviz dla nonkdl.launch
 2) komunikacja z wykorzystaniem węzla KDL -> KDLgraph.png
 3) komunikacja z wykorzystaniem obu węzłów -> COMPARISIONgraph.png
 
+## Porównawcza wizualizacja graficzna rozwiązania kinematyki prostej
+### NONKDL -> fioletowa sfera(Marker), czerwona strzałka(PoseStamped)
+### KDL -> zielony sześcian(Marker), zielona strzałka(PoseStamped)
+
+### Konfiguracja położenia stawów nr1
 
 ![](https://i.postimg.cc/ryQbf3JM/config1.png)
+
+### Konfiguracja położenia stawów nr2
+
+![](https://i.postimg.cc/xCv4KTf3/config2.png)
