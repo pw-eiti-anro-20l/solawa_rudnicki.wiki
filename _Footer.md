@@ -66,3 +66,4 @@ nonkdl.rviz- plik konfiguracyjny rviz dla nonkdl.launch
 1) komunikacja z wykorzystaniem węzla NONKDL ->NONKDLgraph.png
 2) komunikacja z wykorzystaniem węzla KDL -> KDLgraph.png
 3) komunikacja z wykorzystaniem obu węzłów -> COMPARISIONgraph.png
+![](https://postimg.cc/0rKcQtFB)
