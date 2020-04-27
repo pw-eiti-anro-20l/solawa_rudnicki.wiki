@@ -69,10 +69,10 @@ nonkdl.rviz- plik konfiguracyjny rviz dla nonkdl.launch
 ### NONKDL -> fioletowa sfera(Marker), czerwona strzałka(PoseStamped)
 ### KDL -> zielony sześcian(Marker), zielona strzałka(PoseStamped)
 
-### Konfiguracja położenia stawów nr1
+### Zadane wartości kątów w stawach spełniają ograniczenia
 
 ![](https://i.postimg.cc/bwKTv6fG/inscope.png)
 
-### Konfiguracja położenia stawów nr2
+### Zadane wartości kątów w stawach nie spełniają ograniczeń
 
 ![](https://i.postimg.cc/FsdnpkpQ/outofscope.png)
