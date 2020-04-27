@@ -8,6 +8,8 @@ NONKDL_DKIN.py - program wczytujący parametry z pliku dh.json ; odczytujący z 
 KDL_DKIN.py - program wczytujący parametry z pliku dh.json oraz scope.json; obliczający kinematykę prostą z użyciem biblioteki KDL; po kolei tworzy kolejne segmenty tworząc układ z parametrów DH, a na dostępnie segment dodaje do łańcucha kinematycznego; następnie odczytuje wartości złączy z joint_state_publisher'a, jeżeli wartości znajdują się dozwolonym zakresie, na ich podstawie obliczą kinematykę prostą robota, a następnie publikuje wynik w postaci obiektu PoseStamped na temacie kdl_pose oraz w postaci Marker na temacie kdl_visual
 
 ### 2)Folder yaml
+scope.json - wpisujemy w tym pliku ograniczenia kinematyki co do zakresu ruchu stawów, format json umozliwia nam ich latwy odczyt ze wzgledu na swoja postac nazwa->wartosc
+
 dh.json - wpisujemy w tym pliku pozadane wartosci w notacji DH, format json umozliwia nam ich latwy odczyt ze wzgledu na swoja postac nazwa->wartosc
 
 urdf.yaml - plik o rozszerzeniu yaml, do ktorego zapisalismy paramtery poszczegolnych czlonow i stawow w formacie dogodnym dla urdf; ten wplik wczytujemy w naszych plikach urdf jako xacro i korzystamy z jego wartosci tak jak przy innych makrach
