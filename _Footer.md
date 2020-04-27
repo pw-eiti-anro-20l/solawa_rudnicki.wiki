@@ -39,6 +39,8 @@ nonkdl.rviz- plik konfiguracyjny rviz dla nonkdl.launch
 3) Wpisujemy odpowiednie wartosci DH do pliku dh.json
 4) rosrun anro2 dhconverter.py
 
+## Jak wpisać zadane wartości ograniczenia kinematyki co do zakresu ruchu stawów
+1) Wpisujemy odpowiednie wartosci DH do pliku scope.json
 
 ## Jak uruchomic ( tylko NONKDL )
 1) source /opt/ros/melodic/setup.bash 
