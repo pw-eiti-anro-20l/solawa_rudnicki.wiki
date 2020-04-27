@@ -5,7 +5,7 @@ dhconverter.py - program przeliczający zadane wartości z tabeli DH na reprezen
 
 NONKDL_DKIN.py - program wczytujący parametry z pliku dh.json ; odczytujący z joint_state_publisher kąty złącz; obliczający kinematykę prostą bez użycia biblioteki KDL; po kolei tworzy poszczególne macierze jednorodne, a na koniec wymnaża je otrzymując wynikową macierz będącą rozwiązaniem kinematyki prostej; publikuje wynik w postaci obiektu PoseStamped na temacie nkdl_pose oraz w postaci Marker na temacie nkdl_visual
 
-KDL_DKIN.py - program wczytujący parametry z pliku dh.json oraz scope.json; obliczający kinematykę prostą z użyciem biblioteki KDL; po kolei tworzy kolejne segmenty tworząc układ z parametrów DH, a na dostępnie segment dodaje do łańcucha kinematycznego; następnie odczytuje wartości złączy z joint_state_publisher'a, jeżeli wartości znajdują się dozwolonym zakresie na ich podstawie obliczą kinematykę prostą robota, a następnie publikuje wynik w postaci obiektu PoseStamped na temacie nkdl_pose oraz w postaci Marker na temacie nkdl_visual
+KDL_DKIN.py - program wczytujący parametry z pliku dh.json oraz scope.json; obliczający kinematykę prostą z użyciem biblioteki KDL; po kolei tworzy kolejne segmenty tworząc układ z parametrów DH, a na dostępnie segment dodaje do łańcucha kinematycznego; następnie odczytuje wartości złączy z joint_state_publisher'a, jeżeli wartości znajdują się dozwolonym zakresie, na ich podstawie obliczą kinematykę prostą robota, a następnie publikuje wynik w postaci obiektu PoseStamped na temacie nkdl_pose oraz w postaci Marker na temacie nkdl_visual
 
 ### 2)Folder yaml
 dh.json - wpisujemy w tym pliku pozadane wartosci w notacji DH, format json umozliwia nam ich latwy odczyt ze wzgledu na swoja postac nazwa->wartosc
