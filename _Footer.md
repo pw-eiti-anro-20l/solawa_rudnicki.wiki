@@ -3,7 +3,7 @@
 ### 1)Folder scripts
 dhconverter.py - program przeliczający zadane wartości z tabeli DH na reprezentację rotacji adekwatną dla URDF(rpy,xyz); korzystający z biblioteki json, która umożliwia nam czytanie z pliku dh.json, w którym zamieszcamy paramtery naszego robota w notacji DH; program rezultat końcowy zapisuje do pliku urdf.yaml
 
-NONKDL_DKIN.py - program wczytujący parametry z pliku dh.json ; odczytujący z joint_state_publisher kąty złącz; obliczający kinematykę prostą bez użycia biblioteki KDL; po kolei tworzy poszczególne macierze jednorodne, a na koniec wymnaża je otrzymując wynikową macierz będącą rozwiązaniem kinematyki prostej; publikuje wynik w postaci obiektu PoseStamped na temacie nkdl_pose oraz w postaci Marker na temacie nkdl_visual
+NONKDL_DKIN.py - program wczytujący parametry z pliku dh.json oraz scope.json ; odczytujący z joint_state_publisher kąty złącz, jeżeli wartości znajdują się w dozwolonym zakresie; obliczający kinematykę prostą bez użycia biblioteki KDL; po kolei tworzy poszczególne macierze jednorodne, wymnaża je otrzymując wynikową macierz będącą rozwiązaniem kinematyki prostej; publikuje wynik w postaci obiektu PoseStamped na temacie nkdl_pose oraz w postaci Marker na temacie nkdl_visual
 
 KDL_DKIN.py - program wczytujący parametry z pliku dh.json oraz scope.json; obliczający kinematykę prostą z użyciem biblioteki KDL; po kolei tworzy kolejne segmenty tworząc układ z parametrów DH, a na dostępnie segment dodaje do łańcucha kinematycznego; następnie odczytuje wartości złączy z joint_state_publisher'a, jeżeli wartości znajdują się dozwolonym zakresie, na ich podstawie obliczą kinematykę prostą robota, a następnie publikuje wynik w postaci obiektu PoseStamped na temacie kdl_pose oraz w postaci Marker na temacie kdl_visual
 
@@ -71,8 +71,8 @@ nonkdl.rviz- plik konfiguracyjny rviz dla nonkdl.launch
 
 ### Konfiguracja położenia stawów nr1
 
-![](https://i.postimg.cc/ryQbf3JM/config1.png)
+![](https://i.postimg.cc/bwKTv6fG/inscope.png)
 
 ### Konfiguracja położenia stawów nr2
 
-![](https://i.postimg.cc/xCv4KTf3/config2.png)
+![](https://i.postimg.cc/FsdnpkpQ/outofscope.png)
