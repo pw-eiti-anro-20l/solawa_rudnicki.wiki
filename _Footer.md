@@ -71,8 +71,8 @@ nonkdl.rviz- plik konfiguracyjny rviz dla nonkdl.launch
 
 ### Zadane wartości kątów w stawach spełniają ograniczenia
 
-![](https://i.postimg.cc/bwKTv6fG/inscope.png)
+![](https://i.postimg.cc/prwx4VHs/inscope.png)
 
 ### Zadane wartości kątów w stawach nie spełniają ograniczeń
 
-![](https://i.postimg.cc/FsdnpkpQ/outofscope.png)
+![](https://i.postimg.cc/dtj8qh7P/outofscope.png)
