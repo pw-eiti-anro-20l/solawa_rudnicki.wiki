@@ -52,7 +52,7 @@ Oint.srv-
 ## Mechanizmy komunikacji
 ### Grafy przedstawiajace komunikacje miedzy poszczegolnymi wezlami znajdziemy w katalogu graphs:
 
-
+![](https://ibb.co/BqT1Gh6)
 ### Zadane wartości kątów w stawach spełniają ograniczenia
 
 
