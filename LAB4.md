@@ -53,6 +53,8 @@ Oint.srv-
 ### Grafy przedstawiajace komunikacje miedzy poszczegolnymi wezlami znajdziemy w katalogu graphs:
 
 ![](https://i.postimg.cc/gkP6xkGs/intgraph.png)
+
+![](https://i.postimg.cc/NGXHGrvL/ointgraph.png)
 ### Zadane wartości kątów w stawach spełniają ograniczenia
 
 
