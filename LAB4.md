@@ -56,7 +56,8 @@ Oint.srv-
 
 ![](https://i.postimg.cc/NGXHGrvL/ointgraph.png)
 ### Zadane wartości kątów w stawach spełniają ograniczenia
-
-
+![](https://i.postimg.cc/nzy9YnBH/test1terminal.png)
+![](https://i.postimg.cc/5y8YsDS8/test1rviz.png)
+![](https://i.postimg.cc/rFCRxXmk/test1plot.png)
 ### Zadane wartości kątów w stawach nie spełniają ograniczeń
 
