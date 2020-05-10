@@ -50,14 +50,14 @@ Oint.srv-
 2) cd src/solawa_rudnicki/anro3/launch
 
 ## Mechanizmy komunikacji
-### Grafy przedstawiajace komunikacje miedzy poszczegolnymi wezlami znajdziemy w katalogu graphs:
-
+### Grafy przedstawiajace komunikacje miedzy poszczegolnymi wezlami 
+### Schemat komunikacji węzeł interpol->joint_state->robot_state->rviz
 ![](https://i.postimg.cc/gkP6xkGs/intgraph.png)
-
+### Schemat komunikacji węzeł oint->rviz
 ![](https://i.postimg.cc/NGXHGrvL/ointgraph.png)
-### Zadane wartości kątów w stawach spełniają ograniczenia
+### Wizualizacja interpolacji liniowej manipulatora
 ![](https://i.postimg.cc/nzy9YnBH/test1terminal.png)
 ![](https://i.postimg.cc/5y8YsDS8/test1rviz.png)
 ![](https://i.postimg.cc/rFCRxXmk/test1plot.png)
-### Zadane wartości kątów w stawach nie spełniają ograniczeń
+### Wizualizacja interpolacji liniowej układu kartezjańskiego
 
