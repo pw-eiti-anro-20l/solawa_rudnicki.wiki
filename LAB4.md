@@ -54,14 +54,14 @@ Oint.srv-
 ## Jak uruchomić węzeł interpol
 1) W nowym drugim  terminalu 
 2) cd src/solawa_rudnicki/anro4/scripts
-3) rosrun anro4 jcmd.py <j1> <j2> <j3> <t> np . rosrun anro4 jcmd.py 1.5 1.5 0.08 10
+3) rosrun anro4 jcmd.py 'j1' 'j2' 'j3' 't' np . rosrun anro4 jcmd.py 1.5 1.5 0.08 10
 4) W nowym trzecim terminalu
 5) cd src/solawa_rudnicki/anro4/scripts
 6) rosrun anro4 interpolation.py
 ## Jak uruchomić węzeł oint
 1) W nowym drugim  terminalu 
 2) cd src/solawa_rudnicki/anro4/scripts
-3) rosrun anro4 ocm.py <x> <y> <z> <alpha> <beta> <gamma> <t> np . rosrun anro4 ocmd.py 1 2 3 4 5 6 20
+3) rosrun anro4 ocm.py 'x' 'y' 'z' 'alpha' 'beta' 'gamma' 't' np . rosrun anro4 ocmd.py 1 2 3 4 5 6 20
 4) W nowym trzecim terminalu
 5) cd src/solawa_rudnicki/anro4/scripts
 6) rosrun anro4 oint.py
