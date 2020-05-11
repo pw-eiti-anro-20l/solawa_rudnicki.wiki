@@ -7,9 +7,9 @@ interpolation.py - skrypt sprawdzajacy czy podane przez nas dane nie wykraczają
 
 jcmd.py - skrypt z użyciem, którego wpisujemy zadane wartości stawów oraz czas interpolacji; służacy do wywoływania serwisu Interpol; w przypadku błędnego wpisania danych zwraca komunikat służący pomocy przy kolejnym wpisywaniu
 
-oint.py-
+oint.py - skrypt służacy interpolacji pewnego układu w przestrzeni operacyjnej ; wynik publikuje na temacie oint_pose, wiadomość typu PoseStamped
 
-ocmd.py-
+ocmd.py - skrypt z użyciem, którego wpisujemy zadane pozycję, orientacje oraz czas interpolacji pewnego układu w przestrzeni operacyjnej; służacy do wywoływania serwisu Oint
 
 
 ### 2)Folder yaml
@@ -30,10 +30,10 @@ uruchamia joint_state_publisher razem z GUI oraz robot_state_publisher, uruchami
 oint.rviz- plik konfiguracyjny rviz dla moving.launch
 
 ### 6)Folder srv
-Interpol.srv-plik.srv deklarujący rodzaj danych wysyłanych do serwara i tych, które odbierzemy;
-w naszym przypadku wysyłamy zadane położenia stawów oraz czas interpolacji, otrzymujemy status interpolacji oraz wiadomość potwierdzającą jego przebieg
+Interpol.srv - plik.srv deklarujący rodzaj danych wysyłanych do serwara i tych, które odbierzemy;
+w naszym przypadku wysyłamy zadane położenia stawów, czas interpolacji oraz rodzaj interpolacji, otrzymujemy status interpolacji oraz wiadomość potwierdzającą jego przebieg
 
-Oint.srv- 
+Oint.srv - plik.srv deklarujący wiadomości request oraz response serwisu Oint; w naszym przypadku wysyłamy zadane położenia, orientacje oraz czas interpolacji, otrzymujemy status interpolacji oraz wiadomość potwierdzającą jego przebieg
 
 
 ## Jak wpisać zadane wartości i przeliczyć je za pomocą dhconverter.py
@@ -54,7 +54,7 @@ Oint.srv-
 ## Jak uruchomić węzeł interpol
 1) W nowym drugim  terminalu 
 2) cd src/solawa_rudnicki/anro4/scripts
-3) rosrun anro4 jcmd.py 'j1' 'j2' 'j3' 't' np . rosrun anro4 jcmd.py 1.5 1.5 0.08 10
+3) rosrun anro4 jcmd.py 'j1' 'j2' 'j3' 't' 'type' np . rosrun anro4 jcmd.py 1.5 1.5 0.08 10 spline
 4) W nowym trzecim terminalu
 5) cd src/solawa_rudnicki/anro4/scripts
 6) rosrun anro4 interpolation.py
