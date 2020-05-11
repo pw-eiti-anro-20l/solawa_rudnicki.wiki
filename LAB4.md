@@ -72,7 +72,7 @@ Oint.srv - plik.srv deklarujący wiadomości request oraz response serwisu Oint;
 ### Schemat komunikacji węzeł oint->rviz
 ![](https://i.postimg.cc/NGXHGrvL/ointgraph.png)
 ### Wizualizacja interpolacji liniowej manipulatora
-![](https://i.postimg.cc/nzy9YnBH/test1terminal.png)
+### Przy wywołaniu rosrun anro4 jcmd.py 1.5 1.5 0.06 linear 15
 ![](https://i.postimg.cc/5y8YsDS8/test1rviz.png)
 ![](https://i.postimg.cc/rFCRxXmk/test1plot.png)
 ### Wizualizacja interpolacji liniowej układu kartezjańskiego
