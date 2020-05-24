@@ -1,6 +1,7 @@
  LABORATORIUM NR 5
 ## Pliki źródłowe
 ### 1)Folder scripts
+ikin.py - węzeł odczytujący dane z węzła oint_pose (interpolacja trajektorii w przestrzeni operacyjnej), rozwiazujacy zadanie kinematyki odwrotnej bez uzycia numerycznych algorytmow KDL, wynik publikuje w postaci wyznaczonych polozen stawow do robot_state_publisher
 dhconverter.py - program przeliczający zadane wartości z tabeli DH na reprezentację rotacji adekwatną dla URDF(rpy,xyz); korzystający z biblioteki json, która umożliwia nam czytanie z pliku dh.json, w którym zamieszcamy paramtery naszego robota w notacji DH; program rezultat końcowy zapisuje do pliku urdf.yaml
 
 interpolation.py - skrypt sprawdzajacy czy podane przez nas dane nie wykraczają poza ograniczony obszar; służacy interpolacji liniowej poszczególnych stawów manipulatora; wynik publikuje na temacie JointState do węzła joint_state_publisher
@@ -24,10 +25,9 @@ urdf.yaml - plik o rozszerzeniu yaml, do ktorego zapisalismy paramtery poszczego
 moving.urdf- utworzony przez nas plik urdf,zawierajacy model manipulatora ruchomego z mozliwoscia manewrowania stawami. Pierwsze dwa stawy sa typu relovute, obracające się w pewnym zakresie, a trzecie prismatic: poruszające się wzdłuż jednej osi.
 
 ### 4)Folder launch
-moving.launch- plik launch wczytujący model ruchomy naszego robota z pliku moving.urdf,
-uruchamia joint_state_publisher razem z GUI oraz robot_state_publisher, uruchamia Rviz z odpowiednim argumentami
+inv_kin.launch- wczytuje model naszego robota w postaci pliku urdf,inicuje joint_state_publishera oraz robot_state_publishera,inicjuje rviz z odpowiednimi parametrami,inicjuje wezly ikin oraz oint
 ### 5)Folder rviz
-
+1.rviz- plik konfiguracyjny rviz dla inv_kin.launch
 
 ### 6)Folder srv
 Interpol.srv - plik.srv deklarujący rodzaj danych wysyłanych do serwara i tych, które odbierzemy;
@@ -39,39 +39,31 @@ Oint.srv - plik.srv deklarujący wiadomości request oraz response serwisu Oint;
 ## Jak wpisać zadane wartości i przeliczyć je za pomocą dhconverter.py
 1) source /opt/ros/melodic/setup.bash 
    source devel/setup.bash
-2) cd src/solawa_rudnicki/anro3/yaml 
+2) cd src/solawa_rudnicki/anro5/yaml 
 3) Wpisujemy odpowiednie wartosci DH do pliku dh.json
 4) rosrun anro2 dhconverter.py
-
-## Zmiana wartości ograniczenia kinematyki co do zakresu ruchu stawów
-1) Wpisujemy odpowiednie wartosci do pliku scope.json
-
-## Jak wczytać model
+## Jak wczytac model robota i uruchomic wezly ikin,oint oraz ocmd
 1) source /opt/ros/melodic/setup.bash 
    source devel/setup.bash
-2) cd src/solawa_rudnicki/anro4/launch
-3) roslaunch moving.launch
-## Jak uruchomić węzeł interpol
-1) W nowym drugim  terminalu 
-2) cd src/solawa_rudnicki/anro4/scripts
-3) rosrun anro4 jcmd.py 'j1' 'j2' 'j3' 't' 'type' np . rosrun anro4 jcmd.py 1.5 1.5 0.08 10 spline
-4) W nowym trzecim terminalu
-5) cd src/solawa_rudnicki/anro4/scripts
-6) rosrun anro4 interpolation.py
-## Jak uruchomić węzeł oint
-1) W nowym drugim  terminalu 
-2) cd src/solawa_rudnicki/anro4/scripts
-3) rosrun anro4 ocm.py 'x' 'y' 'z' 'alpha' 'beta' 'gamma' 't' np . rosrun anro4 ocmd.py 1 2 3 4 5 6 20
-4) W nowym trzecim terminalu
-5) cd src/solawa_rudnicki/anro4/scripts
-6) rosrun anro4 oint.py
+2) cd src/solawa_rudnicki/anro5/launch
+3) roslaunch inv_kin.launch
+4) W nowym terminalu
+5) cd src/solawa_rudnicki/anro5/scripts
+6) rosrun anro5 ocmd.py x y z alpha beta gamma t np rosrun anro5 ocmd.py 0.1 0.1 0 0 0 0 15
+
 ## Mechanizmy komunikacji
-### Grafy przedstawiajace komunikacje miedzy poszczegolnymi wezlami 
-### Schemat komunikacji węzeł interpol->joint_state->robot_state->rviz
+### Schemat z ocmd
 
-### Schemat komunikacji węzeł oint->rviz
+### Schemat rectangle
 
-### Wizualizacja interpolacji liniowej manipulatora
+### Schemat circle
 
-### Wizualizacja interpolacji liniowej układu kartezjańskiego
+### Osiaganie pozycji zadanej
+![](https://i.postimg.cc/ZYpthcS8/pos2.png)
+![](https://i.postimg.cc/pdQwNV8D/pos.png)
+### Ruch po prostokacie
+
+### Ruch po elipsie
+
+
 
