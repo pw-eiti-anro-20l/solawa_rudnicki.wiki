@@ -2,6 +2,7 @@
 ## Pliki źródłowe
 ### 1)Folder scripts
 ikin.py - węzeł odczytujący dane z węzła oint_pose (interpolacja trajektorii w przestrzeni operacyjnej), rozwiazujacy zadanie kinematyki odwrotnej bez uzycia numerycznych algorytmow KDL, wynik publikuje w postaci wyznaczonych polozen stawow do robot_state_publisher
+
 dhconverter.py - program przeliczający zadane wartości z tabeli DH na reprezentację rotacji adekwatną dla URDF(rpy,xyz); korzystający z biblioteki json, która umożliwia nam czytanie z pliku dh.json, w którym zamieszcamy paramtery naszego robota w notacji DH; program rezultat końcowy zapisuje do pliku urdf.yaml
 
 interpolation.py - skrypt sprawdzajacy czy podane przez nas dane nie wykraczają poza ograniczony obszar; służacy interpolacji liniowej poszczególnych stawów manipulatora; wynik publikuje na temacie JointState do węzła joint_state_publisher
