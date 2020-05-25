@@ -53,18 +53,15 @@ Oint.srv - plik.srv deklarujący wiadomości request oraz response serwisu Oint;
 6) rosrun anro5 ocmd.py x y z alpha beta gamma t np rosrun anro5 ocmd.py 0.1 0.1 0 0 0 0 15
 
 ## Mechanizmy komunikacji
-### Schemat z ocmd
-
-### Schemat rectangle
-
-### Schemat circle
+### Schemat z ikin i ocmd
+![](https://i.postimg.cc/wMjYLyrF/mechanizm.png)
 
 ### Osiaganie pozycji zadanej
 ![](https://i.postimg.cc/ZYpthcS8/pos2.png)
 ![](https://i.postimg.cc/pdQwNV8D/pos.png)
 ### Ruch po prostokacie
-
+![](https://i.postimg.cc/gjJ1n9wT/rect.png)
 ### Ruch po elipsie
-
+![](https://i.postimg.cc/fLMGQSMZ/elispe.png)
 
 
