@@ -50,8 +50,8 @@ Oint.srv - plik.srv deklarujący wiadomości request oraz response serwisu Oint;
 3) roslaunch inv_kin.launch
 4) W nowym terminalu
 5) cd src/solawa_rudnicki/anro5/scripts
-6) rosrun anro5 ocmd.py x y z alpha beta gamma t, **np** rosrun anro5 ocmd.py 0.1 0.1 0 0 0 0 15
-**Aby poruszał się po prostokątnej trajektorii:**
+6) rosrun anro5 ocmd.py x y z alpha beta gamma t, **np** rosrun anro5 ocmd.py 0.1 0.1 0 0 0 0 15 
+**Aby poruszał się po prostokątnej trajektorii:** 
 rosrun anro5 ocmd.py a b t, przykład: rosrun anro5 ocmd.py 0.1 0.25 3
 **Aby poruszał się po eliptycznej trajektorii:**
 rosrun anro5 ocmd.py ox oy, przykład: rosrun anro5 ocmd.py 0.1 0.25
